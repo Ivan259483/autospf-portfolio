@@ -1,14 +1,14 @@
 # AutoSPF+ Portfolio Showcase
 
-AutoSPF+ is a full-stack automotive service management platform built for automotive detailing and protection services. It includes booking, POS/billing, inventory monitoring, live service tracking, role-based dashboards, and AI-assisted service workflows.
+AutoSPF+ is a full-stack automotive service management platform built for automotive detailing and protection services. It includes booking, POS and billing, inventory monitoring, live service tracking, role-based dashboards, and AI-assisted service workflows.
 
 ## Live Demo
 
-🔗 Demo: autospf.shop
+🔗 Demo: https://autospf.shop
 
 ## My Role
 
-Project Manager and Full-stack Developer.
+Project Manager and Full-Stack Developer
 
 I handled the system planning, frontend development, backend integration, dashboard UI, booking workflow, POS flow, live tracker, authentication flow, and deployment preparation.
 
@@ -16,19 +16,21 @@ I handled the system planning, frontend development, backend integration, dashbo
 
 - React
 - TypeScript
+- Vite
+- Tailwind CSS
 - Node.js
 - Express.js
-- MongoDB
-- Tailwind CSS
+- MongoDB / Mongoose
 - Firebase Auth
 - Socket.IO
 - Vercel
+- Render
 
 ## Key Features
 
 ### Customer Side
 - Account registration and login
-- Booking and appointment request
+- Booking and appointment requests
 - Vehicle service tracking
 - Payment proof upload
 - Digital waiver flow
@@ -49,10 +51,10 @@ I handled the system planning, frontend development, backend integration, dashbo
 - Customer management
 - Sales reports
 
-### Quality Checker / Staff Side
+### Quality Checker
 - View assigned jobs
-- Update service stage
-- Upload before/after photos
+- Update service stages
+- Upload before and after photos
 - QC checklist
 - Job completion workflow
 
@@ -68,9 +70,9 @@ Planned screenshots:
 - Customer Dashboard
 - Booking Flow
 - Admin Dashboard
-- Sales/POS Dashboard
+- Sales / POS Dashboard
 - Live Tracker
-- Staff/QC Workflow
+- Staff / QC Workflow
 
 ## Note
 
