@@ -4,7 +4,7 @@ AutoSPF+ is a full-stack automotive service management platform built for automo
 
 ## Live Demo
 
-🔗 Demo: https://nu-capstone-project.vercel.app
+🔗 Demo: autospf.shop
 
 ## My Role
 
